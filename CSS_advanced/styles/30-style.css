@@ -62,7 +62,7 @@ ul.row { margin: 0; padding: 0; list-style: none; }
 .button:hover { color: var(--button-hover-color); text-decoration: var(--button-hover-text-decoration); background-color: var(--button-hover-background); }
 [data-section-theme="dark"] { --button-color: var(--color-white); }
 .card-testimonial { text-align: center; }
-.card-avatar { border-radius: 50%; width: 10rem; height: 10rem; }
+.card-testimonial .card-avatar { border-radius: 50%; width: 10rem; height: 10rem; }
 .card-testimonial .card-quote cite { display: block; padding-top: 1rem; color: var(--color-primary); }
 .section-hero { background-size: 90rem auto; }
 .section-hero .section-title { margin-bottom: 5rem; }
