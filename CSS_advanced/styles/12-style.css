@@ -16,7 +16,7 @@ body { font-weight: var(--font-weight-regular); }
 h1, h2, h3, h4, h5, h6 { font-weight: var(--font-weight-bold); }
 :root { --font-family-base: Open Sans, Helvetica Neue, Helvetica, Arial, sans-serif; --font-family-title: Raleway, Helvetica Neue, Helvetica, Arial, sans-serif; }
 :root { --line-height-small: 1.2; --line-height-base: 1.5; --line-height-big: 1.8; }
-body { min-height: 100vh; line-height: var(--line-height-base); }
+body { line-height: var(--line-height-base); }
 a { text-decoration: none; }
 :root { --section-header-align: center; }
 .section-tagline, .section-header { text-align: var(--section-header-align); }
