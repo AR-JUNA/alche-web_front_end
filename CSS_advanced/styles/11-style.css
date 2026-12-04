@@ -4,7 +4,7 @@ body { color: var(--text-color); }
 a { color: var(--text-color); text-decoration: none; }
 .visually-hidden { display: none; }
 .card-category { color: var(--color-primary); }
-.section-tagline { color: var(--color-primary); }
+.section-tagline { color: var(--color-primary); font-family: var(--font-family-title); text-transform: var(--section-tagline-transform); font-weight: var(--font-weight-bold); }
 :root { --font-family-base: Helvetica Neue, Helvetica, Arial, sans-serif; --font-family-title: Helvetica Neue, Helvetica, Arial, sans-serif; }
 body { font-family: var(--font-family-base); }
 h1, h2, h3, h4, h5, h6 { font-family: var(--font-family-title); }
@@ -20,4 +20,3 @@ body { line-height: var(--line-height-base); }
 :root { --section-header-align: center; }
 .section-tagline, .section-header { text-align: var(--section-header-align); }
 :root { --section-tagline-transform: uppercase; }
-.section-tagline { font-family: var(--font-family-title); text-transform: var(--section-tagline-transform); font-weight: var(--font-weight-bold); }
