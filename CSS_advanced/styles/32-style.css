@@ -94,9 +94,9 @@ ul.row { margin: 0; padding: 0; list-style: none; }
 .button { transition: color var(--transition-duration), background-color var(--transition-duration); }
 .card-work .card-inner { transition: background-color var(--transition-duration); }
 
-.button:hover { transition-duration: var(--transition-duration); transition-property: background-color; }
+.button:hover { transition-duration: var(--transition-duration); transition-property: color, background-color; }
 
 .card-work:hover .card-outer { transform: scale(0.95); }
 .card-work:hover .card-image { transition: var(--transition-duration) var(--transition-cubic-bezier); }
 .card-work .card-inner { transition: var(--transition-duration) var(--transition-cubic-bezier); }
-.button:hover { transition-duration: var(--transition-duration); transition-property: background-color; }
+.button:hover { transition-duration: var(--transition-duration); transition-property: color, background-color; }
