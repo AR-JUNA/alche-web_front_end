@@ -82,3 +82,8 @@ ul.row { margin: 0; padding: 0; list-style: none; } .row::after { content: ""; d
 .card-testimonial .card-quote { position: relative; }
 .card-testimonial .card-quote::before { content: "\201C"; position: absolute; top: -4.5rem; left: -1rem; color: #efeded; font-size: 10rem; z-index: -1; }
 .button { transition: color var(--transition-duration), background-color var(--transition-duration); }
+body { color: #161616; }
+a { color: #161616; }
+.visually-hidden { display: none; }
+.card-category { color: #D73953; }
+.section-tagline { color: #D73953; }
