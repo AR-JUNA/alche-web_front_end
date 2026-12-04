@@ -26,3 +26,4 @@ border: 2px solid rgb(248, 249, 250);
 cursor: pointer;
 text-decoration: none;
 font-family: Lato, sans-serif;
+border: 0.125rem solid transparent;
