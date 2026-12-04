@@ -1,7 +1,7 @@
 html { scroll-behavior: smooth; }
 :root { --color-primary: #d73953; --color-black: #090909; --color-white: #ffffff; --color-light-grey: #f3f3f3; --color-dark-grey: #353535; --text-color: var(--color-black); }
 body { color: var(--text-color); }
-a { color: var(--text-color); }
+a { color: var(--text-color); text-decoration: none; }
 .visually-hidden { display: none; }
 .card-category { color: var(--color-primary); }
 .section-tagline { color: var(--color-primary); }
@@ -17,4 +17,3 @@ h1, h2, h3, h4, h5, h6 { font-weight: var(--font-weight-bold); }
 :root { --font-family-base: Open Sans, Helvetica Neue, Helvetica, Arial, sans-serif; --font-family-title: Raleway, Helvetica Neue, Helvetica, Arial, sans-serif; }
 :root { --line-height-small: 1.2; --line-height-base: 1.5; --line-height-big: 1.8; }
 body { line-height: var(--line-height-base); }
-a { text-decoration: none; }
