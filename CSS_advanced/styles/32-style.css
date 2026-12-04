@@ -85,7 +85,7 @@ ul.row { margin: 0; padding: 0; list-style: none; }
 .card-work:hover .card-title { opacity: 1; }
 .card-testimonial .card-quote { position: relative; }
 .card-testimonial .card-quote::before { content: "\201C"; position: absolute; top: -4.5rem; left: -1rem; color: #efeded; font-size: 10rem; z-index: -1; }
-:root { --transition-duration: .3s; --transition-cubic-bezier: cubic-bezier(0.17, 0.67, 0, 1.0); }
+:root { --transition-duration: .3s; --transition-cubic-bezier: cubic-bezier(0.17, 0.67, 0, 1.01); }
 .card-image { transition: transform var(--transition-duration) var(--transition-cubic-bezier); }
 .card-work:hover .card-image { transform: scale(1.2); }
 .card-work .card-outer { transition: transform var(--transition-duration) var(--transition-cubic-bezier); }
