@@ -1,1 +1,1 @@
-img.masthead-avatar.mb-5
+<img class="masthead-avatar mb-5" src="https://dev-tools.alx-tools.com/img/avataaars.svg" alt="avatar">
